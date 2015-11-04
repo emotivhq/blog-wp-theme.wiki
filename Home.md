@@ -10,7 +10,7 @@ Alternatively, you can clone https://codio.com/thinq4yourself/GiftStarter-Blog-T
 5. `$ git remote add github git@github.com:giftstarter/blog-wp-theme.git`
 6. * Do some changes. Double check 'em!
 7. Git `add` and then `commit` changes
-8. '$ grunt beep`
+8. `$ grunt beep`
 9. Go to https://github.com/giftstarter/blog-wp-theme/releases
 10. Download the latest release `.zip` file (ie - `0.0.2`)
 11. Go to WP Network Theme installer: http://blog.giftstarter.com/wp-admin/network/theme-install.php?upload
